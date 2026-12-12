@@ -53,7 +53,6 @@ RUN if [ "$WITH_BROWSER" = "1" ]; then \
 ENV NANOMUSE_BROWSER_ENABLED=${WITH_BROWSER}
 
 USER muse
-VOLUME ["/data", "/workspace"]
 EXPOSE 8787
 
 # For the default `serve` command; a container running `chat` or `run` has no server and
