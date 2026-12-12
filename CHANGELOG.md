@@ -7,6 +7,7 @@ All notable changes to nanoMuse. The format follows [Keep a Changelog](https://k
 ### Cloud
 
 ### Runtime
+- **Docker image builds on Railway.** The `Dockerfile` no longer declares `VOLUME`, which Railway rejects; `/data` and `/workspace` are still created and owned by the `muse` user, and `docker run -v` mounts work as before.
 
 ### Web
 
